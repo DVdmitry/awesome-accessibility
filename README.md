@@ -596,6 +596,7 @@ Tools and resources for voice-based interaction:
 - [Talon Voice](https://talonvoice.com/) - Hands-free computer control with voice and eye tracking.
 - [Dictation.io](https://dictation.io/) - Free online dictation tool.
 - [DailyVox](https://getdailyvox.com) - Voice-first AI diary for iPhone. On-device speech recognition works fully offline — speak instead of type. Automatic mood tracking via sentiment analysis. No data collection. ([App Store](https://apps.apple.com/app/id6760454642))
+- [TypelessForm](https://typelessform.com) - Voice form filling widget for HTML forms. Eliminates keyboard input entirely — users speak one natural sentence and AI fills every field at once. Drop-in script tag, no backend changes.
 
 ## Neurodiversity Accessibility
 
